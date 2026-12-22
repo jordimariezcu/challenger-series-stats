@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:36:20.209881",
-  "total_tournaments": 201,
+  "generated_at": "2026-12-22T20:17:38.053430",
+  "total_tournaments": 202,
   "total_players": 264,
   "tournaments": [
     {
@@ -177175,39 +177175,960 @@
           "phase": "final"
         }
       ]
+    },
+    {
+      "id": "Timetable-Tournament-21.12.-22.12.2026",
+      "filename": "Timetable-Tournament-21.12.-22.12.2026.pdf",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-22",
+      "players": [],
+      "matches": [
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              8,
+              30
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              9
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              9,
+              0
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Itagaki, Akito",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              9,
+              30
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Stefanidis, Marco",
+          "player2": "Pellny, Thomas",
+          "sets": [
+            [
+              10,
+              0
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "p1_sets": 2,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Lama, Jaime",
+          "sets": [
+            [
+              10,
+              30
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "p1_sets": 0,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Itagaki, Akito",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              11,
+              0
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Stefanidis, Marco",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              11,
+              30
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 2,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Pellny, Thomas",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              12,
+              0
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              8
+            ]
+          ],
+          "p1_sets": 4,
+          "p2_sets": 0,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Itagaki, Akito",
+          "sets": [
+            [
+              12,
+              30
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              3,
+              11
+            ]
+          ],
+          "p1_sets": 0,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              13,
+              0
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              9
+            ]
+          ],
+          "p1_sets": 4,
+          "p2_sets": 1,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Pellny, Thomas",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              13,
+              30
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Stefanidis, Marco",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              14,
+              0
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              4,
+              11
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Itagaki, Akito",
+          "sets": [
+            [
+              14,
+              30
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              8
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 2,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Löffler, Jeromy",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              15,
+              0
+            ],
+            [
+              14,
+              12
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              8
+            ]
+          ],
+          "p1_sets": 4,
+          "p2_sets": 2,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Pellny, Thomas",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              15,
+              30
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              12,
+              10
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 1,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Stefanidis, Marco",
+          "sets": [
+            [
+              16,
+              0
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Itagaki, Akito",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              16,
+              30
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              5
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "p1_sets": 2,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Pellny, Thomas",
+          "sets": [
+            [
+              17,
+              0
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              8
+            ]
+          ],
+          "p1_sets": 4,
+          "p2_sets": 1,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Löffler, Jeromy",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              17,
+              30
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "p1_sets": 0,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Stefanidis, Marco",
+          "sets": [
+            [
+              18,
+              0
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              6,
+              11
+            ]
+          ],
+          "p1_sets": 2,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Itagaki, Akito",
+          "player2": "Pellny, Thomas",
+          "sets": [
+            [
+              18,
+              30
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              19,
+              0
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              2,
+              11
+            ],
+            [
+              4,
+              11
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 3,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Stefanidis, Marco",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              19,
+              30
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 2,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Pellny, Thomas",
+          "sets": [
+            [
+              8,
+              30
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              4,
+              11
+            ]
+          ],
+          "p1_sets": 2,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Cheaib, Dauud",
+          "player2": "Robben, Bennet",
+          "sets": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          "p1_sets": 4,
+          "p2_sets": 1,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Itagaki, Akito",
+          "player2": "Stefanidis, Marco",
+          "sets": [
+            [
+              9,
+              30
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              13
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 2,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Neumaier, Marcel",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              11,
+              7
+            ],
+            [
+              11,
+              4
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 0,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Lama, Jaime",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              10,
+              30
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "p1_sets": 0,
+          "p2_sets": 4,
+          "phase": "round_robin"
+        },
+        {
+          "player1": "Pellny, Thomas",
+          "player2": "Stefanidis, Marco",
+          "sets": [
+            [
+              11,
+              15
+            ],
+            [
+              4,
+              11
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "p1_sets": 0,
+          "p2_sets": 4,
+          "phase": "semifinal"
+        },
+        {
+          "player1": "Cheaib, Dauud",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              11,
+              45
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              6
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 3,
+          "phase": "semifinal"
+        },
+        {
+          "player1": "Pellny, Thomas",
+          "player2": "Löffler, Jeromy",
+          "sets": [
+            [
+              12,
+              40
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              6
+            ],
+            [
+              13,
+              11
+            ]
+          ],
+          "p1_sets": 3,
+          "p2_sets": 2,
+          "phase": "third_place"
+        },
+        {
+          "player1": "Stefanidis, Marco",
+          "player2": "Cheaib, Dauud",
+          "sets": [
+            [
+              13,
+              0
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "p1_sets": 1,
+          "p2_sets": 3,
+          "phase": "final"
+        }
+      ]
     }
   ],
   "players": {
     "Stefanidis, Marco": {
       "name": "Stefanidis, Marco",
-      "total_matches": 377,
-      "wins": 133,
-      "losses": 244,
-      "win_rate": 35.3,
-      "sets_won": 823,
-      "sets_lost": 987,
-      "deuce_won": 191,
-      "deuce_total": 362,
-      "deuce_win_rate": 52.8,
-      "first_set_total": 377,
-      "first_set_win_match_win": 71,
-      "comeback_chances": 183,
-      "comeback_wins": 62,
-      "comeback_rate": 33.9,
-      "wins_2_0": 22,
+      "total_matches": 386,
+      "wins": 137,
+      "losses": 249,
+      "win_rate": 35.5,
+      "sets_won": 845,
+      "sets_lost": 1008,
+      "deuce_won": 193,
+      "deuce_total": 368,
+      "deuce_win_rate": 52.4,
+      "first_set_total": 386,
+      "first_set_win_match_win": 72,
+      "comeback_chances": 187,
+      "comeback_wins": 65,
+      "comeback_rate": 34.8,
+      "wins_2_0": 23,
       "wins_2_1": 66,
       "losses_0_2": 40,
-      "losses_1_2": 100,
-      "ko_wins": 3,
-      "ko_losses": 19,
-      "ko_total": 22,
-      "group_wins": 125,
-      "group_losses": 214,
-      "group_total": 339,
-      "clutch_rate": 13.6,
-      "group_win_rate": 36.9,
-      "form_last10": 20.0,
-      "form_trend": -15.3,
+      "losses_1_2": 102,
+      "ko_wins": 4,
+      "ko_losses": 20,
+      "ko_total": 24,
+      "group_wins": 128,
+      "group_losses": 218,
+      "group_total": 346,
+      "clutch_rate": 16.7,
+      "group_win_rate": 37.0,
+      "form_last10": 40.0,
+      "form_trend": 4.5,
       "best_victim": {
         "name": "Amann, Samuel",
         "wins": 8,
@@ -177221,13 +178142,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 3,
-      "tournaments_played": 50,
-      "total_earnings": 15135,
-      "attendance_rate": 24.9,
-      "current_streak": 0,
+      "tournaments_played": 51,
+      "total_earnings": 15555,
+      "attendance_rate": 25.2,
+      "current_streak": 1,
       "longest_streak": 4,
-      "tournaments_since": 2,
-      "last_seen": "2026-12-10",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2024-06-18",
       "h2h": {
         "Coton, Adrien": {
@@ -177364,9 +178285,9 @@
         },
         "Cheaib, Dauud": {
           "wins": 0,
-          "losses": 12,
-          "sets_won": 14,
-          "sets_lost": 41
+          "losses": 14,
+          "sets_won": 16,
+          "sets_lost": 47
         },
         "Nogami, Makoto": {
           "wins": 3,
@@ -177477,10 +178398,10 @@
           "sets_lost": 23
         },
         "Löffler, Jeromy": {
-          "wins": 1,
+          "wins": 2,
           "losses": 5,
-          "sets_won": 10,
-          "sets_lost": 18
+          "sets_won": 13,
+          "sets_lost": 20
         },
         "Godec, Aljaz": {
           "wins": 0,
@@ -177567,10 +178488,10 @@
           "sets_lost": 17
         },
         "Robben, Bennet": {
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
-          "sets_won": 10,
-          "sets_lost": 10
+          "sets_won": 13,
+          "sets_lost": 12
         },
         "Valenet, Edouard": {
           "wins": 1,
@@ -177622,9 +178543,9 @@
         },
         "Neumaier, Marcel": {
           "wins": 2,
-          "losses": 5,
-          "sets_won": 14,
-          "sets_lost": 21
+          "losses": 6,
+          "sets_won": 17,
+          "sets_lost": 24
         },
         "Kraus, Luis": {
           "wins": 2,
@@ -177705,16 +178626,16 @@
           "sets_lost": 3
         },
         "Lama, Jaime": {
-          "wins": 0,
+          "wins": 1,
           "losses": 4,
-          "sets_won": 7,
-          "sets_lost": 15
+          "sets_won": 10,
+          "sets_lost": 17
         },
         "Itagaki, Akito": {
           "wins": 0,
-          "losses": 8,
-          "sets_won": 11,
-          "sets_lost": 29
+          "losses": 9,
+          "sets_won": 13,
+          "sets_lost": 32
         },
         "Schmitt, Cosmo": {
           "wins": 3,
@@ -177801,10 +178722,10 @@
           "sets_lost": 19
         },
         "Pellny, Thomas": {
-          "wins": 1,
-          "losses": 4,
-          "sets_won": 8,
-          "sets_lost": 16
+          "wins": 2,
+          "losses": 5,
+          "sets_won": 14,
+          "sets_lost": 19
         },
         "Albuquerque, Raegan": {
           "wins": 1,
@@ -177923,42 +178844,52 @@
       },
       "recent_5": [
         {
-          "date": "2026-12-10",
+          "date": "2026-12-21",
+          "opponent": "Pellny, Thomas",
+          "won": false,
+          "score": "2:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Löffler, Jeromy",
+          "won": true,
+          "score": "3:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
           "opponent": "Cheaib, Dauud",
           "won": false,
-          "score": "1:4",
-          "tournament_id": "Timetable-Tournament-10.12.-11.12.2026"
-        },
-        {
-          "date": "2026-12-10",
-          "opponent": "Happek, Sven",
-          "won": false,
           "score": "1:3",
-          "tournament_id": "Timetable-Tournament-10.12.-11.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-10",
-          "opponent": "Fuchs, Michael",
-          "won": true,
-          "score": "3:1",
-          "tournament_id": "Timetable-Tournament-10.12.-11.12.2026"
-        },
-        {
-          "date": "2026-12-10",
-          "opponent": "Moreno, Alex",
-          "won": false,
-          "score": "1:4",
-          "tournament_id": "Timetable-Tournament-10.12.-11.12.2026"
-        },
-        {
-          "date": "2026-12-10",
-          "opponent": "Gossow, Adrian",
+          "date": "2026-12-21",
+          "opponent": "Neumaier, Marcel",
           "won": false,
           "score": "3:3",
-          "tournament_id": "Timetable-Tournament-10.12.-11.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Lama, Jaime",
+          "won": true,
+          "score": "3:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 4,
+          "matches_won": 5,
+          "matches_lost": 4,
+          "sets_won": 22,
+          "sets_lost": 21,
+          "earnings": 420
+        },
         {
           "tournament_id": "Timetable-Tournament-10.12.-11.12.2026",
           "date": "2026-12-10",
@@ -178509,7 +179440,7 @@
       "attendance_rate": 5.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 2,
+      "tournaments_since": 3,
       "last_seen": "2026-12-10",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -178993,10 +179924,10 @@
       "tournament_wins": 0,
       "tournaments_played": 11,
       "total_earnings": 3255,
-      "attendance_rate": 5.5,
+      "attendance_rate": 5.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -179495,7 +180426,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 144,
+      "tournaments_since": 145,
       "last_seen": "2025-03-10",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -179716,7 +180647,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 25,
+      "tournaments_since": 26,
       "last_seen": "2026-09-11",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -179891,7 +180822,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 199,
+      "tournaments_since": 200,
       "last_seen": "2024-06-24",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -180073,10 +181004,10 @@
       "tournament_wins": 1,
       "tournaments_played": 17,
       "total_earnings": 6330,
-      "attendance_rate": 8.5,
+      "attendance_rate": 8.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 162,
+      "tournaments_since": 163,
       "last_seen": "2024-12-09",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -180665,7 +181596,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 200,
+      "tournaments_since": 201,
       "last_seen": "2024-06-18",
       "first_seen": "2024-06-18",
       "h2h": {
@@ -180804,7 +181735,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 198,
+      "tournaments_since": 199,
       "last_seen": "2024-06-27",
       "first_seen": "2024-06-24",
       "h2h": {
@@ -180983,7 +181914,7 @@
       "attendance_rate": 13.4,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2024-06-24",
       "h2h": {
@@ -181768,34 +182699,34 @@
     },
     "Cheaib, Dauud": {
       "name": "Cheaib, Dauud",
-      "total_matches": 448,
-      "wins": 305,
-      "losses": 143,
-      "win_rate": 68.1,
-      "sets_won": 1324,
-      "sets_lost": 771,
-      "deuce_won": 236,
-      "deuce_total": 467,
-      "deuce_win_rate": 50.5,
-      "first_set_total": 448,
-      "first_set_win_match_win": 157,
-      "comeback_chances": 229,
-      "comeback_wins": 148,
-      "comeback_rate": 64.6,
-      "wins_2_0": 92,
-      "wins_2_1": 140,
-      "losses_0_2": 14,
-      "losses_1_2": 47,
-      "ko_wins": 43,
-      "ko_losses": 34,
-      "ko_total": 77,
-      "group_wins": 251,
-      "group_losses": 105,
-      "group_total": 356,
-      "clutch_rate": 55.8,
-      "group_win_rate": 70.5,
-      "form_last10": 60.0,
-      "form_trend": -8.1,
+      "total_matches": 457,
+      "wins": 310,
+      "losses": 147,
+      "win_rate": 67.8,
+      "sets_won": 1348,
+      "sets_lost": 787,
+      "deuce_won": 240,
+      "deuce_total": 474,
+      "deuce_win_rate": 50.6,
+      "first_set_total": 456,
+      "first_set_win_match_win": 159,
+      "comeback_chances": 234,
+      "comeback_wins": 151,
+      "comeback_rate": 64.5,
+      "wins_2_0": 93,
+      "wins_2_1": 144,
+      "losses_0_2": 15,
+      "losses_1_2": 48,
+      "ko_wins": 44,
+      "ko_losses": 35,
+      "ko_total": 79,
+      "group_wins": 255,
+      "group_losses": 108,
+      "group_total": 363,
+      "clutch_rate": 55.7,
+      "group_win_rate": 70.2,
+      "form_last10": 50.0,
+      "form_trend": -17.8,
       "best_victim": {
         "name": "Mosiuk, Mykhailo",
         "wins": 13,
@@ -181809,13 +182740,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 15,
-      "tournaments_played": 52,
-      "total_earnings": 31335,
-      "attendance_rate": 25.9,
-      "current_streak": 1,
+      "tournaments_played": 53,
+      "total_earnings": 31845,
+      "attendance_rate": 26.2,
+      "current_streak": 2,
       "longest_streak": 4,
       "tournaments_since": 0,
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "first_seen": "2024-06-24",
       "h2h": {
         "Lotfijanabadi, Miad": {
@@ -182006,9 +182937,9 @@
         },
         "Neumaier, Marcel": {
           "wins": 5,
-          "losses": 0,
+          "losses": 1,
           "sets_won": 16,
-          "sets_lost": 5
+          "sets_lost": 8
         },
         "Bertrand, Irvin": {
           "wins": 0,
@@ -182047,10 +182978,10 @@
           "sets_lost": 10
         },
         "Löffler, Jeromy": {
-          "wins": 7,
-          "losses": 6,
-          "sets_won": 36,
-          "sets_lost": 29
+          "wins": 8,
+          "losses": 7,
+          "sets_won": 43,
+          "sets_lost": 32
         },
         "Piguave, Diego": {
           "wins": 4,
@@ -182071,10 +183002,10 @@
           "sets_lost": 0
         },
         "Stefanidis, Marco": {
-          "wins": 10,
+          "wins": 12,
           "losses": 2,
-          "sets_won": 41,
-          "sets_lost": 14
+          "sets_won": 47,
+          "sets_lost": 16
         },
         "Willeke, Johannes": {
           "wins": 3,
@@ -182432,9 +183363,9 @@
         },
         "Lama, Jaime": {
           "wins": 2,
-          "losses": 1,
-          "sets_won": 9,
-          "sets_lost": 6
+          "losses": 2,
+          "sets_won": 12,
+          "sets_lost": 9
         },
         "Kraus, Luis": {
           "wins": 3,
@@ -182503,10 +183434,10 @@
           "sets_lost": 3
         },
         "Robben, Bennet": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "sets_won": 4,
-          "sets_lost": 0
+          "sets_won": 8,
+          "sets_lost": 1
         },
         "Kizakisz, Nikolaosz": {
           "wins": 1,
@@ -182528,15 +183459,15 @@
         },
         "Pellny, Thomas": {
           "wins": 2,
-          "losses": 0,
-          "sets_won": 6,
-          "sets_lost": 4
+          "losses": 1,
+          "sets_won": 7,
+          "sets_lost": 7
         },
         "Itagaki, Akito": {
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
-          "sets_won": 4,
-          "sets_lost": 6
+          "sets_won": 7,
+          "sets_lost": 7
         },
         "Lindsö, Daniel": {
           "wins": 1,
@@ -182601,42 +183532,52 @@
       },
       "recent_5": [
         {
-          "date": "2026-12-17",
-          "opponent": "Mendes, Enio",
+          "date": "2026-12-21",
+          "opponent": "Lama, Jaime",
           "won": false,
           "score": "3:3",
-          "tournament_id": "Timetable-Tournament-17.12.-18.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-17",
-          "opponent": "Fadeev, Kirill",
+          "date": "2026-12-21",
+          "opponent": "Itagaki, Akito",
+          "won": true,
+          "score": "3:1",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Stefanidis, Marco",
+          "won": true,
+          "score": "3:1",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Pellny, Thomas",
+          "won": false,
+          "score": "1:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Löffler, Jeromy",
           "won": true,
           "score": "4:0",
-          "tournament_id": "Timetable-Tournament-17.12.-18.12.2026"
-        },
-        {
-          "date": "2026-12-17",
-          "opponent": "Spiess, Marlon",
-          "won": true,
-          "score": "4:2",
-          "tournament_id": "Timetable-Tournament-17.12.-18.12.2026"
-        },
-        {
-          "date": "2026-12-17",
-          "opponent": "Zech, Damian",
-          "won": false,
-          "score": "3:3",
-          "tournament_id": "Timetable-Tournament-17.12.-18.12.2026"
-        },
-        {
-          "date": "2026-12-17",
-          "opponent": "Schärrer, Mauro",
-          "won": false,
-          "score": "2:3",
-          "tournament_id": "Timetable-Tournament-17.12.-18.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 3,
+          "matches_won": 6,
+          "matches_lost": 3,
+          "sets_won": 24,
+          "sets_lost": 16,
+          "earnings": 510
+        },
         {
           "tournament_id": "Timetable-Tournament-17.12.-18.12.2026",
           "date": "2026-12-17",
@@ -183204,10 +184145,10 @@
       "tournament_wins": 2,
       "tournaments_played": 16,
       "total_earnings": 7695,
-      "attendance_rate": 8.0,
+      "attendance_rate": 7.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 50,
+      "tournaments_since": 51,
       "last_seen": "2026-05-14",
       "first_seen": "2024-06-24",
       "h2h": {
@@ -183805,10 +184746,10 @@
       "tournament_wins": 12,
       "tournaments_played": 46,
       "total_earnings": 26235,
-      "attendance_rate": 22.9,
+      "attendance_rate": 22.8,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 28,
+      "tournaments_since": 29,
       "last_seen": "2026-08-24",
       "first_seen": "2024-06-24",
       "h2h": {
@@ -185057,7 +185998,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 182,
+      "tournaments_since": 183,
       "last_seen": "2024-09-05",
       "first_seen": "2024-06-24",
       "h2h": {
@@ -185356,7 +186297,7 @@
       "attendance_rate": 14.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 3,
+      "tournaments_since": 4,
       "last_seen": "2026-12-07",
       "first_seen": "2024-06-27",
       "h2h": {
@@ -186298,10 +187239,10 @@
       "tournament_wins": 0,
       "tournaments_played": 43,
       "total_earnings": 8955,
-      "attendance_rate": 21.4,
-      "current_streak": 1,
+      "attendance_rate": 21.3,
+      "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2024-06-27",
       "h2h": {
@@ -187432,7 +188373,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 82,
+      "tournaments_since": 83,
       "last_seen": "2025-12-22",
       "first_seen": "2024-06-27",
       "h2h": {
@@ -187626,10 +188567,10 @@
       "tournament_wins": 0,
       "tournaments_played": 15,
       "total_earnings": 3960,
-      "attendance_rate": 7.5,
+      "attendance_rate": 7.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 28,
+      "tournaments_since": 29,
       "last_seen": "2026-08-24",
       "first_seen": "2024-07-01",
       "h2h": {
@@ -188238,7 +189179,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 179,
+      "tournaments_since": 180,
       "last_seen": "2024-09-16",
       "first_seen": "2024-07-01",
       "h2h": {
@@ -188537,7 +189478,7 @@
       "attendance_rate": 5.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 148,
+      "tournaments_since": 149,
       "last_seen": "2025-02-17",
       "first_seen": "2024-07-01",
       "h2h": {
@@ -188972,7 +189913,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 196,
+      "tournaments_since": 197,
       "last_seen": "2024-07-04",
       "first_seen": "2024-07-01",
       "h2h": {
@@ -189151,7 +190092,7 @@
       "attendance_rate": 5.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 58,
+      "tournaments_since": 59,
       "last_seen": "2026-04-13",
       "first_seen": "2024-07-01",
       "h2h": {
@@ -189610,7 +190551,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 196,
+      "tournaments_since": 197,
       "last_seen": "2024-07-04",
       "first_seen": "2024-07-04",
       "h2h": {
@@ -189755,7 +190696,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 54,
+      "tournaments_since": 55,
       "last_seen": "2026-04-30",
       "first_seen": "2024-07-04",
       "h2h": {
@@ -190118,7 +191059,7 @@
       "attendance_rate": 4.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 162,
+      "tournaments_since": 163,
       "last_seen": "2024-12-09",
       "first_seen": "2024-07-04",
       "h2h": {
@@ -190509,7 +191450,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 196,
+      "tournaments_since": 197,
       "last_seen": "2024-07-04",
       "first_seen": "2024-07-04",
       "h2h": {
@@ -190644,7 +191585,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 196,
+      "tournaments_since": 197,
       "last_seen": "2024-07-04",
       "first_seen": "2024-07-04",
       "h2h": {
@@ -190722,10 +191663,10 @@
       "tournament_wins": 12,
       "tournaments_played": 41,
       "total_earnings": 24120,
-      "attendance_rate": 20.4,
-      "current_streak": 1,
+      "attendance_rate": 20.3,
+      "current_streak": 0,
       "longest_streak": 4,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2024-07-08",
       "h2h": {
@@ -191860,7 +192801,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 195,
+      "tournaments_since": 196,
       "last_seen": "2024-07-08",
       "first_seen": "2024-07-08",
       "h2h": {
@@ -192002,10 +192943,10 @@
       "tournament_wins": 4,
       "tournaments_played": 15,
       "total_earnings": 8010,
-      "attendance_rate": 7.5,
-      "current_streak": 2,
+      "attendance_rate": 7.4,
+      "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2024-07-08",
       "h2h": {
@@ -192569,10 +193510,10 @@
       "tournament_wins": 0,
       "tournaments_played": 70,
       "total_earnings": 12690,
-      "attendance_rate": 34.8,
-      "current_streak": 1,
+      "attendance_rate": 34.7,
+      "current_streak": 0,
       "longest_streak": 4,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2024-07-08",
       "h2h": {
@@ -194187,7 +195128,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 90,
+      "tournaments_since": 91,
       "last_seen": "2025-11-13",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194436,7 +195377,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 170,
+      "tournaments_since": 171,
       "last_seen": "2024-10-28",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194657,7 +195598,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194786,7 +195727,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194857,7 +195798,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194928,7 +195869,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -194999,7 +195940,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -195070,7 +196011,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -195141,7 +196082,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -195212,7 +196153,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 194,
+      "tournaments_since": 195,
       "last_seen": "2024-07-11",
       "first_seen": "2024-07-11",
       "h2h": {
@@ -195290,10 +196231,10 @@
       "tournament_wins": 11,
       "tournaments_played": 38,
       "total_earnings": 22305,
-      "attendance_rate": 18.9,
-      "current_streak": 2,
+      "attendance_rate": 18.8,
+      "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2024-07-15",
       "h2h": {
@@ -196296,7 +197237,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 193,
+      "tournaments_since": 194,
       "last_seen": "2024-07-15",
       "first_seen": "2024-07-15",
       "h2h": {
@@ -196431,7 +197372,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 193,
+      "tournaments_since": 194,
       "last_seen": "2024-07-15",
       "first_seen": "2024-07-15",
       "h2h": {
@@ -196573,10 +197514,10 @@
       "tournament_wins": 3,
       "tournaments_played": 38,
       "total_earnings": 14250,
-      "attendance_rate": 18.9,
+      "attendance_rate": 18.8,
       "current_streak": 0,
       "longest_streak": 4,
-      "tournaments_since": 9,
+      "tournaments_since": 10,
       "last_seen": "2026-11-12",
       "first_seen": "2024-07-22",
       "h2h": {
@@ -197685,7 +198626,7 @@
       "attendance_rate": 4.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 87,
+      "tournaments_since": 88,
       "last_seen": "2025-12-01",
       "first_seen": "2024-07-22",
       "h2h": {
@@ -198135,10 +199076,10 @@
       "tournament_wins": 9,
       "tournaments_played": 34,
       "total_earnings": 21660,
-      "attendance_rate": 16.9,
+      "attendance_rate": 16.8,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 4,
+      "tournaments_since": 5,
       "last_seen": "2026-11-30",
       "first_seen": "2024-07-29",
       "h2h": {
@@ -199198,10 +200139,10 @@
       "tournament_wins": 0,
       "tournaments_played": 20,
       "total_earnings": 4440,
-      "attendance_rate": 10.0,
+      "attendance_rate": 9.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 3,
+      "tournaments_since": 4,
       "last_seen": "2026-12-07",
       "first_seen": "2024-07-29",
       "h2h": {
@@ -199910,7 +200851,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 181,
+      "tournaments_since": 182,
       "last_seen": "2024-09-09",
       "first_seen": "2024-07-29",
       "h2h": {
@@ -200101,7 +201042,7 @@
       "attendance_rate": 12.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 52,
+      "tournaments_since": 53,
       "last_seen": "2026-05-07",
       "first_seen": "2024-08-05",
       "h2h": {
@@ -200934,7 +201875,7 @@
       "attendance_rate": 4.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 26,
+      "tournaments_since": 27,
       "last_seen": "2026-09-08",
       "first_seen": "2024-08-05",
       "h2h": {
@@ -201378,10 +202319,10 @@
       "tournament_wins": 8,
       "tournaments_played": 20,
       "total_earnings": 12165,
-      "attendance_rate": 10.0,
+      "attendance_rate": 9.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 11,
+      "tournaments_since": 12,
       "last_seen": "2026-11-05",
       "first_seen": "2024-08-08",
       "h2h": {
@@ -202060,7 +203001,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 189,
+      "tournaments_since": 190,
       "last_seen": "2024-08-08",
       "first_seen": "2024-08-08",
       "h2h": {
@@ -202205,7 +203146,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 95,
+      "tournaments_since": 96,
       "last_seen": "2025-10-23",
       "first_seen": "2024-08-12",
       "h2h": {
@@ -202550,7 +203491,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 183,
+      "tournaments_since": 184,
       "last_seen": "2024-09-02",
       "first_seen": "2024-08-12",
       "h2h": {
@@ -202695,34 +203636,34 @@
     },
     "Neumaier, Marcel": {
       "name": "Neumaier, Marcel",
-      "total_matches": 137,
-      "wins": 57,
-      "losses": 80,
-      "win_rate": 41.6,
-      "sets_won": 339,
-      "sets_lost": 336,
-      "deuce_won": 80,
-      "deuce_total": 142,
-      "deuce_win_rate": 56.3,
-      "first_set_total": 136,
-      "first_set_win_match_win": 37,
-      "comeback_chances": 58,
+      "total_matches": 144,
+      "wins": 59,
+      "losses": 85,
+      "win_rate": 41.0,
+      "sets_won": 353,
+      "sets_lost": 354,
+      "deuce_won": 82,
+      "deuce_total": 148,
+      "deuce_win_rate": 55.4,
+      "first_set_total": 142,
+      "first_set_win_match_win": 38,
+      "comeback_chances": 61,
       "comeback_wins": 19,
-      "comeback_rate": 32.8,
-      "wins_2_0": 10,
-      "wins_2_1": 30,
-      "losses_0_2": 13,
-      "losses_1_2": 24,
+      "comeback_rate": 31.1,
+      "wins_2_0": 11,
+      "wins_2_1": 31,
+      "losses_0_2": 15,
+      "losses_1_2": 25,
       "ko_wins": 3,
       "ko_losses": 6,
       "ko_total": 9,
-      "group_wins": 52,
-      "group_losses": 71,
-      "group_total": 123,
+      "group_wins": 54,
+      "group_losses": 76,
+      "group_total": 130,
       "clutch_rate": 33.3,
-      "group_win_rate": 42.3,
-      "form_last10": 30.0,
-      "form_trend": -11.6,
+      "group_win_rate": 41.5,
+      "form_last10": 20.0,
+      "form_trend": -21.0,
       "best_victim": {
         "name": "Amann, Samuel",
         "wins": 3,
@@ -202736,13 +203677,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 0,
-      "tournaments_played": 18,
-      "total_earnings": 6435,
-      "attendance_rate": 9.0,
-      "current_streak": 0,
+      "tournaments_played": 19,
+      "total_earnings": 6630,
+      "attendance_rate": 9.4,
+      "current_streak": 1,
       "longest_streak": 2,
-      "tournaments_since": 1,
-      "last_seen": "2026-12-14",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2024-08-12",
       "h2h": {
         "Bosbach, Lukas": {
@@ -202782,9 +203723,9 @@
           "sets_lost": 3
         },
         "Cheaib, Dauud": {
-          "wins": 0,
+          "wins": 1,
           "losses": 5,
-          "sets_won": 5,
+          "sets_won": 8,
           "sets_lost": 16
         },
         "Klein, Dennis": {
@@ -202843,9 +203784,9 @@
         },
         "Löffler, Jeromy": {
           "wins": 1,
-          "losses": 5,
-          "sets_won": 13,
-          "sets_lost": 18
+          "losses": 6,
+          "sets_won": 14,
+          "sets_lost": 21
         },
         "Almeida, Siddharta": {
           "wins": 1,
@@ -202891,9 +203832,9 @@
         },
         "Stefanidis, Marco": {
           "wins": 4,
-          "losses": 3,
-          "sets_won": 21,
-          "sets_lost": 14
+          "losses": 4,
+          "sets_won": 24,
+          "sets_lost": 17
         },
         "Alcayde, Guillaume": {
           "wins": 1,
@@ -203029,9 +203970,9 @@
         },
         "Lama, Jaime": {
           "wins": 2,
-          "losses": 2,
+          "losses": 3,
           "sets_won": 11,
-          "sets_lost": 7
+          "sets_lost": 11
         },
         "Ostrovskyi, Andrii": {
           "wins": 1,
@@ -203152,46 +204093,74 @@
           "losses": 1,
           "sets_won": 1,
           "sets_lost": 3
+        },
+        "Robben, Bennet": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 3,
+          "sets_lost": 3
+        },
+        "Itagaki, Akito": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 0,
+          "sets_lost": 4
+        },
+        "Pellny, Thomas": {
+          "wins": 1,
+          "losses": 0,
+          "sets_won": 4,
+          "sets_lost": 1
         }
       },
       "recent_5": [
         {
-          "date": "2026-12-14",
-          "opponent": "Rinderer, Daniel",
-          "won": false,
-          "score": "1:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
-        },
-        {
-          "date": "2026-12-14",
-          "opponent": "Koloidenko, Pylyp",
+          "date": "2026-12-21",
+          "opponent": "Robben, Bennet",
           "won": false,
           "score": "3:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-14",
-          "opponent": "Mendes, Enio",
-          "won": false,
-          "score": "2:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
-        },
-        {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "opponent": "Lama, Jaime",
-          "won": true,
-          "score": "4:0",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "won": false,
+          "score": "0:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-14",
-          "opponent": "Turrini, Rafael Vinicius",
+          "date": "2026-12-21",
+          "opponent": "Itagaki, Akito",
           "won": false,
-          "score": "2:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "score": "0:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Stefanidis, Marco",
+          "won": false,
+          "score": "3:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Pellny, Thomas",
+          "won": true,
+          "score": "4:1",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 6,
+          "matches_won": 2,
+          "matches_lost": 5,
+          "sets_won": 14,
+          "sets_lost": 18,
+          "earnings": 195
+        },
         {
           "tournament_id": "Timetable-Tournament-14.12.-15.12.2026",
           "date": "2026-12-14",
@@ -203422,7 +204391,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 94,
+      "tournaments_since": 95,
       "last_seen": "2025-10-27",
       "first_seen": "2024-08-12",
       "h2h": {
@@ -203603,7 +204572,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 186,
+      "tournaments_since": 187,
       "last_seen": "2024-08-19",
       "first_seen": "2024-08-12",
       "h2h": {
@@ -203784,7 +204753,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 187,
+      "tournaments_since": 188,
       "last_seen": "2024-08-15",
       "first_seen": "2024-08-15",
       "h2h": {
@@ -203929,7 +204898,7 @@
       "attendance_rate": 10.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 5,
+      "tournaments_since": 6,
       "last_seen": "2026-11-26",
       "first_seen": "2024-08-15",
       "h2h": {
@@ -204638,7 +205607,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 185,
+      "tournaments_since": 186,
       "last_seen": "2024-08-22",
       "first_seen": "2024-08-19",
       "h2h": {
@@ -204777,34 +205746,34 @@
     },
     "Löffler, Jeromy": {
       "name": "Löffler, Jeromy",
-      "total_matches": 313,
-      "wins": 168,
-      "losses": 145,
-      "win_rate": 53.7,
-      "sets_won": 819,
-      "sets_lost": 686,
-      "deuce_won": 172,
-      "deuce_total": 322,
-      "deuce_win_rate": 53.4,
-      "first_set_total": 313,
-      "first_set_win_match_win": 92,
-      "comeback_chances": 161,
-      "comeback_wins": 76,
+      "total_matches": 322,
+      "wins": 172,
+      "losses": 150,
+      "win_rate": 53.4,
+      "sets_won": 844,
+      "sets_lost": 706,
+      "deuce_won": 181,
+      "deuce_total": 334,
+      "deuce_win_rate": 54.2,
+      "first_set_total": 322,
+      "first_set_win_match_win": 95,
+      "comeback_chances": 163,
+      "comeback_wins": 77,
       "comeback_rate": 47.2,
-      "wins_2_0": 41,
-      "wins_2_1": 73,
-      "losses_0_2": 25,
+      "wins_2_0": 42,
+      "wins_2_1": 75,
+      "losses_0_2": 26,
       "losses_1_2": 49,
       "ko_wins": 13,
-      "ko_losses": 26,
-      "ko_total": 39,
-      "group_wins": 151,
-      "group_losses": 106,
-      "group_total": 257,
-      "clutch_rate": 33.3,
-      "group_win_rate": 58.8,
-      "form_last10": 70.0,
-      "form_trend": 16.3,
+      "ko_losses": 27,
+      "ko_total": 40,
+      "group_wins": 155,
+      "group_losses": 109,
+      "group_total": 264,
+      "clutch_rate": 32.5,
+      "group_win_rate": 58.7,
+      "form_last10": 50.0,
+      "form_trend": -3.4,
       "best_victim": {
         "name": "Willeke, Johannes",
         "wins": 5,
@@ -204817,14 +205786,14 @@
         "losses": 4,
         "win_pct": 0.0
       },
-      "tournament_wins": 3,
-      "tournaments_played": 38,
-      "total_earnings": 16950,
-      "attendance_rate": 18.9,
-      "current_streak": 0,
+      "tournament_wins": 4,
+      "tournaments_played": 39,
+      "total_earnings": 17670,
+      "attendance_rate": 19.3,
+      "current_streak": 1,
       "longest_streak": 3,
-      "tournaments_since": 12,
-      "last_seen": "2026-11-02",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2024-08-19",
       "h2h": {
         "Lehmann, Matthew": {
@@ -204853,9 +205822,9 @@
         },
         "Cheaib, Dauud": {
           "wins": 3,
-          "losses": 10,
-          "sets_won": 29,
-          "sets_lost": 36
+          "losses": 12,
+          "sets_won": 32,
+          "sets_lost": 43
         },
         "Kosolosky, Olav": {
           "wins": 0,
@@ -205117,9 +206086,9 @@
         },
         "Stefanidis, Marco": {
           "wins": 4,
-          "losses": 2,
-          "sets_won": 18,
-          "sets_lost": 10
+          "losses": 3,
+          "sets_won": 20,
+          "sets_lost": 13
         },
         "Godec, Aljaz": {
           "wins": 1,
@@ -205200,10 +206169,10 @@
           "sets_lost": 2
         },
         "Neumaier, Marcel": {
-          "wins": 5,
+          "wins": 6,
           "losses": 1,
-          "sets_won": 18,
-          "sets_lost": 13
+          "sets_won": 21,
+          "sets_lost": 14
         },
         "Yunusov, Aliafsar": {
           "wins": 1,
@@ -205230,9 +206199,9 @@
           "sets_lost": 9
         },
         "Lama, Jaime": {
-          "wins": 3,
+          "wins": 4,
           "losses": 0,
-          "sets_won": 10,
+          "sets_won": 14,
           "sets_lost": 4
         },
         "Moosmann, Kai": {
@@ -205338,10 +206307,10 @@
           "sets_lost": 4
         },
         "Itagaki, Akito": {
-          "wins": 0,
+          "wins": 1,
           "losses": 3,
-          "sets_won": 6,
-          "sets_lost": 9
+          "sets_won": 10,
+          "sets_lost": 10
         },
         "Fadeev, Kirill 2 Bertrand, Irvin +3 +12": {
           "wins": 1,
@@ -205438,46 +206407,68 @@
           "losses": 1,
           "sets_won": 2,
           "sets_lost": 4
+        },
+        "Pellny, Thomas": {
+          "wins": 0,
+          "losses": 2,
+          "sets_won": 5,
+          "sets_lost": 6
+        },
+        "Robben, Bennet": {
+          "wins": 1,
+          "losses": 0,
+          "sets_won": 4,
+          "sets_lost": 2
         }
       },
       "recent_5": [
         {
-          "date": "2026-11-02",
-          "opponent": "Colvin, Tom",
-          "won": true,
-          "score": "4:0",
-          "tournament_id": "Timetable-Tournament-02.11.-03.11.2026"
-        },
-        {
-          "date": "2026-11-02",
-          "opponent": "Felippi, Lucca",
-          "won": false,
-          "score": "2:4",
-          "tournament_id": "Timetable-Tournament-02.11.-03.11.2026"
-        },
-        {
-          "date": "2026-11-02",
-          "opponent": "Schmitt, Cosmo",
+          "date": "2026-12-21",
+          "opponent": "Itagaki, Akito",
           "won": true,
           "score": "4:1",
-          "tournament_id": "Timetable-Tournament-02.11.-03.11.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-11-02",
-          "opponent": "Misal, John Russel",
-          "won": true,
-          "score": "3:2",
-          "tournament_id": "Timetable-Tournament-02.11.-03.11.2026"
-        },
-        {
-          "date": "2026-11-02",
+          "date": "2026-12-21",
           "opponent": "Stefanidis, Marco",
+          "won": false,
+          "score": "2:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Pellny, Thomas",
+          "won": false,
+          "score": "3:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Robben, Bennet",
           "won": true,
-          "score": "3:2",
-          "tournament_id": "Timetable-Tournament-02.11.-03.11.2026"
+          "score": "4:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Cheaib, Dauud",
+          "won": false,
+          "score": "0:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 1,
+          "matches_won": 6,
+          "matches_lost": 3,
+          "sets_won": 25,
+          "sets_lost": 20,
+          "earnings": 720
+        },
         {
           "tournament_id": "Timetable-Tournament-02.11.-03.11.2026",
           "date": "2026-11-02",
@@ -205908,7 +206899,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 143,
+      "tournaments_since": 144,
       "last_seen": "2025-03-13",
       "first_seen": "2024-08-19",
       "h2h": {
@@ -206269,7 +207260,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 164,
+      "tournaments_since": 165,
       "last_seen": "2024-11-28",
       "first_seen": "2024-08-19",
       "h2h": {
@@ -206596,7 +207587,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 135,
+      "tournaments_since": 136,
       "last_seen": "2025-04-17",
       "first_seen": "2024-08-22",
       "h2h": {
@@ -206873,7 +207864,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 159,
+      "tournaments_since": 160,
       "last_seen": "2024-12-19",
       "first_seen": "2024-08-29",
       "h2h": {
@@ -207086,7 +208077,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 31,
+      "tournaments_since": 32,
       "last_seen": "2026-08-10",
       "first_seen": "2024-08-29",
       "h2h": {
@@ -207434,10 +208425,10 @@
       "tournament_wins": 0,
       "tournaments_played": 17,
       "total_earnings": 2760,
-      "attendance_rate": 8.5,
+      "attendance_rate": 8.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 10,
+      "tournaments_since": 11,
       "last_seen": "2026-11-09",
       "first_seen": "2024-09-02",
       "h2h": {
@@ -208078,7 +209069,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 154,
+      "tournaments_since": 155,
       "last_seen": "2025-01-16",
       "first_seen": "2024-09-05",
       "h2h": {
@@ -208349,7 +209340,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 148,
+      "tournaments_since": 149,
       "last_seen": "2025-02-17",
       "first_seen": "2024-09-09",
       "h2h": {
@@ -208620,7 +209611,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 122,
+      "tournaments_since": 123,
       "last_seen": "2025-06-16",
       "first_seen": "2024-09-09",
       "h2h": {
@@ -208847,7 +209838,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 180,
+      "tournaments_since": 181,
       "last_seen": "2024-09-12",
       "first_seen": "2024-09-12",
       "h2h": {
@@ -208989,10 +209980,10 @@
       "tournament_wins": 0,
       "tournaments_played": 20,
       "total_earnings": 6150,
-      "attendance_rate": 10.0,
+      "attendance_rate": 9.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 24,
+      "tournaments_since": 25,
       "last_seen": "2026-09-14",
       "first_seen": "2024-09-12",
       "h2h": {
@@ -209725,7 +210716,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 176,
+      "tournaments_since": 177,
       "last_seen": "2024-09-30",
       "first_seen": "2024-09-12",
       "h2h": {
@@ -209906,7 +210897,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 179,
+      "tournaments_since": 180,
       "last_seen": "2024-09-16",
       "first_seen": "2024-09-16",
       "h2h": {
@@ -210051,7 +211042,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 178,
+      "tournaments_since": 179,
       "last_seen": "2024-09-19",
       "first_seen": "2024-09-16",
       "h2h": {
@@ -210226,7 +211217,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 179,
+      "tournaments_since": 180,
       "last_seen": "2024-09-16",
       "first_seen": "2024-09-16",
       "h2h": {
@@ -210368,10 +211359,10 @@
       "tournament_wins": 0,
       "tournaments_played": 15,
       "total_earnings": 5445,
-      "attendance_rate": 7.5,
+      "attendance_rate": 7.4,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 4,
+      "tournaments_since": 5,
       "last_seen": "2026-11-30",
       "first_seen": "2024-09-16",
       "h2h": {
@@ -210947,10 +211938,10 @@
       "tournament_wins": 0,
       "tournaments_played": 15,
       "total_earnings": 5790,
-      "attendance_rate": 7.5,
+      "attendance_rate": 7.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 6,
+      "tournaments_since": 7,
       "last_seen": "2026-11-23",
       "first_seen": "2024-09-19",
       "h2h": {
@@ -211531,7 +212522,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 178,
+      "tournaments_since": 179,
       "last_seen": "2024-09-19",
       "first_seen": "2024-09-19",
       "h2h": {
@@ -211676,7 +212667,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 163,
+      "tournaments_since": 164,
       "last_seen": "2024-12-02",
       "first_seen": "2024-09-26",
       "h2h": {
@@ -211984,10 +212975,10 @@
       "tournament_wins": 0,
       "tournaments_played": 16,
       "total_earnings": 2625,
-      "attendance_rate": 8.0,
+      "attendance_rate": 7.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 25,
+      "tournaments_since": 26,
       "last_seen": "2026-09-11",
       "first_seen": "2024-09-26",
       "h2h": {
@@ -212602,7 +213593,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 176,
+      "tournaments_since": 177,
       "last_seen": "2024-09-30",
       "first_seen": "2024-09-30",
       "h2h": {
@@ -212747,7 +213738,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 11,
+      "tournaments_since": 12,
       "last_seen": "2026-11-05",
       "first_seen": "2024-10-03",
       "h2h": {
@@ -213015,10 +214006,10 @@
       "tournament_wins": 0,
       "tournaments_played": 13,
       "total_earnings": 3480,
-      "attendance_rate": 6.5,
+      "attendance_rate": 6.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 5,
+      "tournaments_since": 6,
       "last_seen": "2026-11-26",
       "first_seen": "2024-10-03",
       "h2h": {
@@ -213565,7 +214556,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 10,
+      "tournaments_since": 11,
       "last_seen": "2026-11-09",
       "first_seen": "2024-10-07",
       "h2h": {
@@ -213928,7 +214919,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 70,
+      "tournaments_since": 71,
       "last_seen": "2026-02-26",
       "first_seen": "2024-10-07",
       "h2h": {
@@ -214269,7 +215260,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 173,
+      "tournaments_since": 174,
       "last_seen": "2024-10-14",
       "first_seen": "2024-10-14",
       "h2h": {
@@ -214414,7 +215405,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 57,
+      "tournaments_since": 58,
       "last_seen": "2026-04-16",
       "first_seen": "2024-10-17",
       "h2h": {
@@ -214667,7 +215658,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 140,
+      "tournaments_since": 141,
       "last_seen": "2025-03-27",
       "first_seen": "2024-10-21",
       "h2h": {
@@ -214882,7 +215873,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 170,
+      "tournaments_since": 171,
       "last_seen": "2024-10-28",
       "first_seen": "2024-10-28",
       "h2h": {
@@ -215017,7 +216008,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 169,
+      "tournaments_since": 170,
       "last_seen": "2024-11-04",
       "first_seen": "2024-11-04",
       "h2h": {
@@ -215153,10 +216144,10 @@
       "tournament_wins": 1,
       "tournaments_played": 13,
       "total_earnings": 5625,
-      "attendance_rate": 6.5,
+      "attendance_rate": 6.4,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 40,
+      "tournaments_since": 41,
       "last_seen": "2026-06-29",
       "first_seen": "2024-11-04",
       "h2h": {
@@ -215703,7 +216694,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 4,
+      "tournaments_since": 5,
       "last_seen": "2026-11-30",
       "first_seen": "2024-11-11",
       "h2h": {
@@ -216046,7 +217037,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 62,
+      "tournaments_since": 63,
       "last_seen": "2026-03-30",
       "first_seen": "2024-11-11",
       "h2h": {
@@ -216394,10 +217385,10 @@
       "tournament_wins": 1,
       "tournaments_played": 42,
       "total_earnings": 9300,
-      "attendance_rate": 20.9,
+      "attendance_rate": 20.8,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 1,
+      "tournaments_since": 2,
       "last_seen": "2026-12-14",
       "first_seen": "2024-11-11",
       "h2h": {
@@ -217512,7 +218503,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 167,
+      "tournaments_since": 168,
       "last_seen": "2024-11-14",
       "first_seen": "2024-11-14",
       "h2h": {
@@ -217647,7 +218638,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 166,
+      "tournaments_since": 167,
       "last_seen": "2024-11-18",
       "first_seen": "2024-11-14",
       "h2h": {
@@ -217834,7 +218825,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 165,
+      "tournaments_since": 166,
       "last_seen": "2024-11-25",
       "first_seen": "2024-11-25",
       "h2h": {
@@ -217969,7 +218960,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 163,
+      "tournaments_since": 164,
       "last_seen": "2024-12-02",
       "first_seen": "2024-12-02",
       "h2h": {
@@ -218114,7 +219105,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 1,
+      "tournaments_since": 2,
       "last_seen": "2026-12-14",
       "first_seen": "2024-12-09",
       "h2h": {
@@ -218385,7 +219376,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 161,
+      "tournaments_since": 162,
       "last_seen": "2024-12-12",
       "first_seen": "2024-12-09",
       "h2h": {
@@ -218566,7 +219557,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 64,
+      "tournaments_since": 65,
       "last_seen": "2026-03-19",
       "first_seen": "2024-12-12",
       "h2h": {
@@ -218890,10 +219881,10 @@
       "tournament_wins": 4,
       "tournaments_played": 12,
       "total_earnings": 5715,
-      "attendance_rate": 6.0,
+      "attendance_rate": 5.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 61,
+      "tournaments_since": 62,
       "last_seen": "2026-04-02",
       "first_seen": "2024-12-16",
       "h2h": {
@@ -219366,7 +220357,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2024-12-16",
       "h2h": {
@@ -219555,7 +220546,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2024-12-16",
       "h2h": {
@@ -219798,7 +220789,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 160,
+      "tournaments_since": 161,
       "last_seen": "2024-12-16",
       "first_seen": "2024-12-16",
       "h2h": {
@@ -219879,7 +220870,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 75,
+      "tournaments_since": 76,
       "last_seen": "2026-02-02",
       "first_seen": "2024-12-19",
       "h2h": {
@@ -220178,7 +221169,7 @@
       "attendance_rate": 4.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 28,
+      "tournaments_since": 29,
       "last_seen": "2026-08-24",
       "first_seen": "2025-01-02",
       "h2h": {
@@ -220545,34 +221536,34 @@
     },
     "Lama, Jaime": {
       "name": "Lama, Jaime",
-      "total_matches": 249,
-      "wins": 80,
-      "losses": 169,
-      "win_rate": 32.1,
-      "sets_won": 531,
-      "sets_lost": 670,
-      "deuce_won": 121,
-      "deuce_total": 241,
+      "total_matches": 256,
+      "wins": 83,
+      "losses": 173,
+      "win_rate": 32.4,
+      "sets_won": 549,
+      "sets_lost": 687,
+      "deuce_won": 125,
+      "deuce_total": 249,
       "deuce_win_rate": 50.2,
-      "first_set_total": 249,
-      "first_set_win_match_win": 41,
-      "comeback_chances": 122,
-      "comeback_wins": 39,
+      "first_set_total": 256,
+      "first_set_win_match_win": 43,
+      "comeback_chances": 125,
+      "comeback_wins": 40,
       "comeback_rate": 32.0,
-      "wins_2_0": 15,
-      "wins_2_1": 39,
-      "losses_0_2": 38,
+      "wins_2_0": 16,
+      "wins_2_1": 40,
+      "losses_0_2": 39,
       "losses_1_2": 50,
       "ko_wins": 4,
       "ko_losses": 7,
       "ko_total": 11,
-      "group_wins": 75,
-      "group_losses": 159,
-      "group_total": 234,
+      "group_wins": 78,
+      "group_losses": 163,
+      "group_total": 241,
       "clutch_rate": 36.4,
-      "group_win_rate": 32.1,
-      "form_last10": 10.0,
-      "form_trend": -22.1,
+      "group_win_rate": 32.4,
+      "form_last10": 30.0,
+      "form_trend": -2.4,
       "best_victim": {
         "name": "Nogami, Makoto",
         "wins": 3,
@@ -220586,13 +221577,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 1,
-      "tournaments_played": 35,
-      "total_earnings": 9675,
-      "attendance_rate": 17.4,
-      "current_streak": 0,
+      "tournaments_played": 36,
+      "total_earnings": 9930,
+      "attendance_rate": 17.8,
+      "current_streak": 1,
       "longest_streak": 3,
-      "tournaments_since": 1,
-      "last_seen": "2026-12-14",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2025-01-02",
       "h2h": {
         "Zeimys, Kestutis": {
@@ -220771,9 +221762,9 @@
         },
         "Cheaib, Dauud": {
           "wins": 0,
-          "losses": 3,
-          "sets_won": 6,
-          "sets_lost": 9
+          "losses": 4,
+          "sets_won": 9,
+          "sets_lost": 12
         },
         "Rinderer, Daniel": {
           "wins": 0,
@@ -220831,9 +221822,9 @@
         },
         "Löffler, Jeromy": {
           "wins": 0,
-          "losses": 3,
+          "losses": 4,
           "sets_won": 4,
-          "sets_lost": 10
+          "sets_lost": 14
         },
         "Patil, Gururaj": {
           "wins": 1,
@@ -220843,15 +221834,15 @@
         },
         "Stefanidis, Marco": {
           "wins": 4,
-          "losses": 0,
-          "sets_won": 15,
-          "sets_lost": 7
+          "losses": 1,
+          "sets_won": 17,
+          "sets_lost": 10
         },
         "Robben, Bennet": {
-          "wins": 1,
+          "wins": 2,
           "losses": 6,
-          "sets_won": 11,
-          "sets_lost": 23
+          "sets_won": 15,
+          "sets_lost": 24
         },
         "Colvin, Tom": {
           "wins": 2,
@@ -220860,10 +221851,10 @@
           "sets_lost": 5
         },
         "Itagaki, Akito": {
-          "wins": 0,
+          "wins": 1,
           "losses": 3,
-          "sets_won": 6,
-          "sets_lost": 10
+          "sets_won": 9,
+          "sets_lost": 12
         },
         "Valuch, Alexander": {
           "wins": 3,
@@ -220950,9 +221941,9 @@
           "sets_lost": 3
         },
         "Neumaier, Marcel": {
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
-          "sets_won": 7,
+          "sets_won": 11,
           "sets_lost": 11
         },
         "Maier, Lars": {
@@ -221071,9 +222062,9 @@
         },
         "Pellny, Thomas": {
           "wins": 1,
-          "losses": 1,
-          "sets_won": 6,
-          "sets_lost": 5
+          "losses": 2,
+          "sets_won": 8,
+          "sets_lost": 9
         },
         "Luu, Finn": {
           "wins": 0,
@@ -221096,42 +222087,52 @@
       },
       "recent_5": [
         {
-          "date": "2026-12-14",
-          "opponent": "Turrini, Rafael Vinicius",
+          "date": "2026-12-21",
+          "opponent": "Cheaib, Dauud",
           "won": false,
-          "score": "2:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "score": "3:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-14",
-          "opponent": "Mendes, Enio",
-          "won": false,
-          "score": "1:4",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
-        },
-        {
-          "date": "2026-12-14",
-          "opponent": "David, Petr",
-          "won": false,
-          "score": "0:4",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
-        },
-        {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "opponent": "Neumaier, Marcel",
-          "won": false,
-          "score": "0:4",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "won": true,
+          "score": "4:0",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-14",
-          "opponent": "Rinderer, Daniel",
+          "date": "2026-12-21",
+          "opponent": "Robben, Bennet",
+          "won": true,
+          "score": "4:1",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Itagaki, Akito",
+          "won": true,
+          "score": "3:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Stefanidis, Marco",
           "won": false,
           "score": "2:3",
-          "tournament_id": "Timetable-Tournament-14.12.-15.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 5,
+          "matches_won": 3,
+          "matches_lost": 4,
+          "sets_won": 18,
+          "sets_lost": 17,
+          "earnings": 255
+        },
         {
           "tournament_id": "Timetable-Tournament-14.12.-15.12.2026",
           "date": "2026-12-14",
@@ -221522,7 +222523,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 158,
+      "tournaments_since": 159,
       "last_seen": "2025-01-02",
       "first_seen": "2025-01-02",
       "h2h": {
@@ -221657,7 +222658,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 31,
+      "tournaments_since": 32,
       "last_seen": "2026-08-10",
       "first_seen": "2025-01-02",
       "h2h": {
@@ -221838,7 +222839,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 144,
+      "tournaments_since": 145,
       "last_seen": "2025-03-10",
       "first_seen": "2025-01-06",
       "h2h": {
@@ -222069,7 +223070,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 98,
+      "tournaments_since": 99,
       "last_seen": "2025-10-06",
       "first_seen": "2025-01-13",
       "h2h": {
@@ -222370,7 +223371,7 @@
       "attendance_rate": 2.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 138,
+      "tournaments_since": 139,
       "last_seen": "2025-04-07",
       "first_seen": "2025-01-16",
       "h2h": {
@@ -222617,7 +223618,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 138,
+      "tournaments_since": 139,
       "last_seen": "2025-04-07",
       "first_seen": "2025-01-16",
       "h2h": {
@@ -222818,7 +223819,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 154,
+      "tournaments_since": 155,
       "last_seen": "2025-01-16",
       "first_seen": "2025-01-16",
       "h2h": {
@@ -222889,7 +223890,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 153,
+      "tournaments_since": 154,
       "last_seen": "2025-01-20",
       "first_seen": "2025-01-20",
       "h2h": {
@@ -223031,10 +224032,10 @@
       "tournament_wins": 26,
       "tournaments_played": 45,
       "total_earnings": 32145,
-      "attendance_rate": 22.4,
+      "attendance_rate": 22.3,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 1,
+      "tournaments_since": 2,
       "last_seen": "2026-12-14",
       "first_seen": "2025-01-27",
       "h2h": {
@@ -224159,7 +225160,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 141,
+      "tournaments_since": 142,
       "last_seen": "2025-03-24",
       "first_seen": "2025-02-03",
       "h2h": {
@@ -224380,7 +225381,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 151,
+      "tournaments_since": 152,
       "last_seen": "2025-02-03",
       "first_seen": "2025-02-03",
       "h2h": {
@@ -224525,7 +225526,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 14,
+      "tournaments_since": 15,
       "last_seen": "2026-10-22",
       "first_seen": "2025-02-03",
       "h2h": {
@@ -224866,7 +225867,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 150,
+      "tournaments_since": 151,
       "last_seen": "2025-02-10",
       "first_seen": "2025-02-10",
       "h2h": {
@@ -225011,7 +226012,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 97,
+      "tournaments_since": 98,
       "last_seen": "2025-10-13",
       "first_seen": "2025-02-13",
       "h2h": {
@@ -225254,7 +226255,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 149,
+      "tournaments_since": 150,
       "last_seen": "2025-02-13",
       "first_seen": "2025-02-13",
       "h2h": {
@@ -225399,7 +226400,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 100,
+      "tournaments_since": 101,
       "last_seen": "2025-09-25",
       "first_seen": "2025-02-24",
       "h2h": {
@@ -225630,7 +226631,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-02-24",
       "h2h": {
@@ -225809,7 +226810,7 @@
       "attendance_rate": 4.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 5,
+      "tournaments_since": 6,
       "last_seen": "2026-11-26",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226224,7 +227225,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226359,7 +227360,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226430,7 +227431,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226501,7 +227502,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226572,7 +227573,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226643,7 +227644,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 146,
+      "tournaments_since": 147,
       "last_seen": "2025-03-03",
       "first_seen": "2025-03-03",
       "h2h": {
@@ -226721,10 +227722,10 @@
       "tournament_wins": 6,
       "tournaments_played": 14,
       "total_earnings": 9300,
-      "attendance_rate": 7.0,
+      "attendance_rate": 6.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 28,
+      "tournaments_since": 29,
       "last_seen": "2026-08-24",
       "first_seen": "2025-03-06",
       "h2h": {
@@ -227271,7 +228272,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 145,
+      "tournaments_since": 146,
       "last_seen": "2025-03-06",
       "first_seen": "2025-03-06",
       "h2h": {
@@ -227406,7 +228407,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 143,
+      "tournaments_since": 144,
       "last_seen": "2025-03-13",
       "first_seen": "2025-03-06",
       "h2h": {
@@ -227581,7 +228582,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-20",
       "h2h": {
@@ -227756,7 +228757,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 141,
+      "tournaments_since": 142,
       "last_seen": "2025-03-24",
       "first_seen": "2025-03-24",
       "h2h": {
@@ -227891,7 +228892,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 141,
+      "tournaments_since": 142,
       "last_seen": "2025-03-24",
       "first_seen": "2025-03-24",
       "h2h": {
@@ -228036,7 +229037,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 97,
+      "tournaments_since": 98,
       "last_seen": "2025-10-13",
       "first_seen": "2025-03-27",
       "h2h": {
@@ -228251,7 +229252,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 99,
+      "tournaments_since": 100,
       "last_seen": "2025-09-29",
       "first_seen": "2025-03-27",
       "h2h": {
@@ -228426,7 +229427,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228497,7 +229498,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228568,7 +229569,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228639,7 +229640,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228710,7 +229711,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228781,7 +229782,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 139,
+      "tournaments_since": 140,
       "last_seen": "2025-03-31",
       "first_seen": "2025-03-31",
       "h2h": {
@@ -228852,7 +229853,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 138,
+      "tournaments_since": 139,
       "last_seen": "2025-04-07",
       "first_seen": "2025-04-07",
       "h2h": {
@@ -228987,7 +229988,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 138,
+      "tournaments_since": 139,
       "last_seen": "2025-04-07",
       "first_seen": "2025-04-07",
       "h2h": {
@@ -229068,7 +230069,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 67,
+      "tournaments_since": 68,
       "last_seen": "2026-03-09",
       "first_seen": "2025-04-10",
       "h2h": {
@@ -229407,7 +230408,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 136,
+      "tournaments_since": 137,
       "last_seen": "2025-04-14",
       "first_seen": "2025-04-14",
       "h2h": {
@@ -229542,7 +230543,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 131,
+      "tournaments_since": 132,
       "last_seen": "2025-05-05",
       "first_seen": "2025-04-17",
       "h2h": {
@@ -229751,7 +230752,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 55,
+      "tournaments_since": 56,
       "last_seen": "2026-04-27",
       "first_seen": "2025-05-01",
       "h2h": {
@@ -229982,34 +230983,34 @@
     },
     "Robben, Bennet": {
       "name": "Robben, Bennet",
-      "total_matches": 94,
-      "wins": 33,
-      "losses": 61,
-      "win_rate": 35.1,
-      "sets_won": 202,
-      "sets_lost": 249,
-      "deuce_won": 52,
-      "deuce_total": 98,
-      "deuce_win_rate": 53.1,
-      "first_set_total": 94,
-      "first_set_win_match_win": 14,
-      "comeback_chances": 48,
+      "total_matches": 101,
+      "wins": 34,
+      "losses": 67,
+      "win_rate": 33.7,
+      "sets_won": 215,
+      "sets_lost": 273,
+      "deuce_won": 55,
+      "deuce_total": 103,
+      "deuce_win_rate": 53.4,
+      "first_set_total": 101,
+      "first_set_win_match_win": 15,
+      "comeback_chances": 52,
       "comeback_wins": 19,
-      "comeback_rate": 39.6,
+      "comeback_rate": 36.5,
       "wins_2_0": 6,
       "wins_2_1": 12,
-      "losses_0_2": 13,
-      "losses_1_2": 21,
+      "losses_0_2": 14,
+      "losses_1_2": 23,
       "ko_wins": 0,
       "ko_losses": 5,
       "ko_total": 5,
-      "group_wins": 31,
-      "group_losses": 53,
-      "group_total": 84,
+      "group_wins": 32,
+      "group_losses": 59,
+      "group_total": 91,
       "clutch_rate": 0.0,
-      "group_win_rate": 36.9,
-      "form_last10": 50.0,
-      "form_trend": 14.9,
+      "group_win_rate": 35.2,
+      "form_last10": 20.0,
+      "form_trend": -13.7,
       "best_victim": {
         "name": "Happek, Sven",
         "wins": 3,
@@ -230023,13 +231024,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 0,
-      "tournaments_played": 13,
-      "total_earnings": 3900,
-      "attendance_rate": 6.5,
-      "current_streak": 0,
+      "tournaments_played": 14,
+      "total_earnings": 4095,
+      "attendance_rate": 6.9,
+      "current_streak": 1,
       "longest_streak": 2,
-      "tournaments_since": 8,
-      "last_seen": "2026-11-16",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2025-05-01",
       "h2h": {
         "Qiu, Liang": {
@@ -230088,9 +231089,9 @@
         },
         "Stefanidis, Marco": {
           "wins": 2,
-          "losses": 2,
-          "sets_won": 10,
-          "sets_lost": 10
+          "losses": 3,
+          "sets_won": 12,
+          "sets_lost": 13
         },
         "Yefimov, Viktor": {
           "wins": 0,
@@ -230100,15 +231101,15 @@
         },
         "Lama, Jaime": {
           "wins": 5,
-          "losses": 2,
-          "sets_won": 23,
-          "sets_lost": 11
+          "losses": 3,
+          "sets_won": 24,
+          "sets_lost": 15
         },
         "Itagaki, Akito": {
-          "wins": 0,
+          "wins": 1,
           "losses": 6,
-          "sets_won": 11,
-          "sets_lost": 21
+          "sets_won": 15,
+          "sets_lost": 23
         },
         "Colvin, Tom": {
           "wins": 1,
@@ -230154,9 +231155,9 @@
         },
         "Cheaib, Dauud": {
           "wins": 0,
-          "losses": 1,
-          "sets_won": 0,
-          "sets_lost": 4
+          "losses": 2,
+          "sets_won": 1,
+          "sets_lost": 8
         },
         "Valuch, Alexander": {
           "wins": 0,
@@ -230283,46 +231284,74 @@
           "losses": 0,
           "sets_won": 3,
           "sets_lost": 2
+        },
+        "Neumaier, Marcel": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 3,
+          "sets_lost": 3
+        },
+        "Pellny, Thomas": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 0,
+          "sets_lost": 4
+        },
+        "Löffler, Jeromy": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 2,
+          "sets_lost": 4
         }
       },
       "recent_5": [
         {
-          "date": "2026-11-16",
-          "opponent": "Happek, Sven",
-          "won": true,
-          "score": "3:1",
-          "tournament_id": "Timetable-Tournament-16.11.-17.11.2026"
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "Dixon, Xavier",
-          "won": false,
-          "score": "1:3",
-          "tournament_id": "Timetable-Tournament-16.11.-17.11.2026"
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "Rinderer, Daniel",
-          "won": false,
-          "score": "1:3",
-          "tournament_id": "Timetable-Tournament-16.11.-17.11.2026"
-        },
-        {
-          "date": "2026-11-16",
-          "opponent": "Koloidenko, Pylyp",
+          "date": "2026-12-21",
+          "opponent": "Neumaier, Marcel",
           "won": false,
           "score": "3:3",
-          "tournament_id": "Timetable-Tournament-16.11.-17.11.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-11-16",
-          "opponent": "Dreykorn, Linus",
+          "date": "2026-12-21",
+          "opponent": "Pellny, Thomas",
+          "won": false,
+          "score": "0:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Lama, Jaime",
+          "won": false,
+          "score": "1:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Löffler, Jeromy",
+          "won": false,
+          "score": "2:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Itagaki, Akito",
           "won": true,
-          "score": "3:2",
-          "tournament_id": "Timetable-Tournament-16.11.-17.11.2026"
+          "score": "4:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 8,
+          "matches_won": 2,
+          "matches_lost": 5,
+          "sets_won": 13,
+          "sets_lost": 24,
+          "earnings": 195
+        },
         {
           "tournament_id": "Timetable-Tournament-16.11.-17.11.2026",
           "date": "2026-11-16",
@@ -230493,7 +231522,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 132,
+      "tournaments_since": 133,
       "last_seen": "2025-05-01",
       "first_seen": "2025-05-01",
       "h2h": {
@@ -230572,9 +231601,9 @@
       "tournaments_played": 10,
       "total_earnings": 4875,
       "attendance_rate": 5.0,
-      "current_streak": 1,
+      "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2025-05-05",
       "h2h": {
@@ -231043,7 +232072,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 54,
+      "tournaments_since": 55,
       "last_seen": "2026-04-30",
       "first_seen": "2025-05-05",
       "h2h": {
@@ -231326,7 +232355,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 106,
+      "tournaments_since": 107,
       "last_seen": "2025-08-25",
       "first_seen": "2025-05-15",
       "h2h": {
@@ -231541,7 +232570,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 130,
+      "tournaments_since": 131,
       "last_seen": "2025-05-15",
       "first_seen": "2025-05-15",
       "h2h": {
@@ -231683,10 +232712,10 @@
       "tournament_wins": 0,
       "tournaments_played": 13,
       "total_earnings": 4395,
-      "attendance_rate": 6.5,
+      "attendance_rate": 6.4,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 10,
+      "tournaments_since": 11,
       "last_seen": "2026-11-09",
       "first_seen": "2025-05-19",
       "h2h": {
@@ -232181,7 +233210,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 116,
+      "tournaments_since": 117,
       "last_seen": "2025-07-14",
       "first_seen": "2025-06-02",
       "h2h": {
@@ -232437,10 +233466,10 @@
       "tournament_wins": 0,
       "tournaments_played": 16,
       "total_earnings": 5625,
-      "attendance_rate": 8.0,
+      "attendance_rate": 7.9,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 43,
+      "tournaments_since": 44,
       "last_seen": "2026-06-18",
       "first_seen": "2025-06-09",
       "h2h": {
@@ -233023,7 +234052,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 14,
+      "tournaments_since": 15,
       "last_seen": "2026-10-22",
       "first_seen": "2025-06-09",
       "h2h": {
@@ -233386,7 +234415,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 122,
+      "tournaments_since": 123,
       "last_seen": "2025-06-16",
       "first_seen": "2025-06-16",
       "h2h": {
@@ -233521,7 +234550,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 118,
+      "tournaments_since": 119,
       "last_seen": "2025-07-07",
       "first_seen": "2025-06-16",
       "h2h": {
@@ -233740,7 +234769,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 103,
+      "tournaments_since": 104,
       "last_seen": "2025-09-11",
       "first_seen": "2025-06-30",
       "h2h": {
@@ -233989,7 +235018,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 77,
+      "tournaments_since": 78,
       "last_seen": "2026-01-22",
       "first_seen": "2025-06-30",
       "h2h": {
@@ -234183,10 +235212,10 @@
       "tournament_wins": 0,
       "tournaments_played": 35,
       "total_earnings": 9645,
-      "attendance_rate": 17.4,
+      "attendance_rate": 17.3,
       "current_streak": 0,
       "longest_streak": 4,
-      "tournaments_since": 5,
+      "tournaments_since": 6,
       "last_seen": "2026-11-26",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235183,7 +236212,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235254,7 +236283,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235383,7 +236412,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235454,7 +236483,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235525,7 +236554,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235613,7 +236642,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235684,7 +236713,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235772,7 +236801,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 119,
+      "tournaments_since": 120,
       "last_seen": "2025-07-03",
       "first_seen": "2025-07-03",
       "h2h": {
@@ -235843,7 +236872,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 118,
+      "tournaments_since": 119,
       "last_seen": "2025-07-07",
       "first_seen": "2025-07-07",
       "h2h": {
@@ -235978,7 +237007,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 118,
+      "tournaments_since": 119,
       "last_seen": "2025-07-07",
       "first_seen": "2025-07-07",
       "h2h": {
@@ -236113,7 +237142,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 116,
+      "tournaments_since": 117,
       "last_seen": "2025-07-14",
       "first_seen": "2025-07-10",
       "h2h": {
@@ -236282,7 +237311,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 116,
+      "tournaments_since": 117,
       "last_seen": "2025-07-14",
       "first_seen": "2025-07-14",
       "h2h": {
@@ -236375,34 +237404,34 @@
     },
     "Pellny, Thomas": {
       "name": "Pellny, Thomas",
-      "total_matches": 44,
-      "wins": 24,
-      "losses": 20,
-      "win_rate": 54.5,
-      "sets_won": 122,
-      "sets_lost": 96,
-      "deuce_won": 29,
-      "deuce_total": 53,
-      "deuce_win_rate": 54.7,
-      "first_set_total": 44,
-      "first_set_win_match_win": 12,
-      "comeback_chances": 22,
-      "comeback_wins": 12,
-      "comeback_rate": 54.5,
-      "wins_2_0": 2,
-      "wins_2_1": 14,
-      "losses_0_2": 1,
-      "losses_1_2": 8,
+      "total_matches": 53,
+      "wins": 30,
+      "losses": 23,
+      "win_rate": 56.6,
+      "sets_won": 147,
+      "sets_lost": 115,
+      "deuce_won": 33,
+      "deuce_total": 64,
+      "deuce_win_rate": 51.6,
+      "first_set_total": 53,
+      "first_set_win_match_win": 15,
+      "comeback_chances": 28,
+      "comeback_wins": 15,
+      "comeback_rate": 53.6,
+      "wins_2_0": 3,
+      "wins_2_1": 16,
+      "losses_0_2": 2,
+      "losses_1_2": 9,
       "ko_wins": 1,
-      "ko_losses": 5,
-      "ko_total": 6,
-      "group_wins": 21,
-      "group_losses": 13,
-      "group_total": 34,
-      "clutch_rate": 16.7,
-      "group_win_rate": 61.8,
+      "ko_losses": 6,
+      "ko_total": 7,
+      "group_wins": 26,
+      "group_losses": 15,
+      "group_total": 41,
+      "clutch_rate": 14.3,
+      "group_win_rate": 63.4,
       "form_last10": 70.0,
-      "form_trend": 15.5,
+      "form_trend": 13.4,
       "best_victim": {
         "name": "Happek, Sven",
         "wins": 3,
@@ -236410,19 +237439,19 @@
         "win_pct": 100.0
       },
       "nemesis": {
-        "name": "Stefanidis, Marco",
-        "wins": 3,
+        "name": "Cheaib, Dauud",
+        "wins": 1,
         "losses": 2,
-        "win_pct": 60.0
+        "win_pct": 33.3
       },
       "tournament_wins": 1,
-      "tournaments_played": 5,
-      "total_earnings": 2505,
-      "attendance_rate": 2.5,
-      "current_streak": 0,
+      "tournaments_played": 6,
+      "total_earnings": 3105,
+      "attendance_rate": 3.0,
+      "current_streak": 1,
       "longest_streak": 1,
-      "tournaments_since": 10,
-      "last_seen": "2026-11-09",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2025-07-21",
       "h2h": {
         "Amann, Samuel": {
@@ -236468,10 +237497,10 @@
           "sets_lost": 1
         },
         "Stefanidis, Marco": {
-          "wins": 3,
-          "losses": 2,
-          "sets_won": 16,
-          "sets_lost": 8
+          "wins": 4,
+          "losses": 3,
+          "sets_won": 19,
+          "sets_lost": 14
         },
         "Rebetez, Yoan": {
           "wins": 0,
@@ -236540,10 +237569,10 @@
           "sets_lost": 4
         },
         "Cheaib, Dauud": {
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
-          "sets_won": 4,
-          "sets_lost": 6
+          "sets_won": 7,
+          "sets_lost": 7
         },
         "Bott, Markus": {
           "wins": 1,
@@ -236582,50 +237611,84 @@
           "sets_lost": 3
         },
         "Lama, Jaime": {
+          "wins": 2,
+          "losses": 1,
+          "sets_won": 9,
+          "sets_lost": 8
+        },
+        "Robben, Bennet": {
+          "wins": 1,
+          "losses": 0,
+          "sets_won": 4,
+          "sets_lost": 0
+        },
+        "Löffler, Jeromy": {
           "wins": 1,
           "losses": 1,
-          "sets_won": 5,
-          "sets_lost": 6
+          "sets_won": 6,
+          "sets_lost": 5
+        },
+        "Neumaier, Marcel": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 1,
+          "sets_lost": 4
+        },
+        "Itagaki, Akito": {
+          "wins": 1,
+          "losses": 0,
+          "sets_won": 4,
+          "sets_lost": 1
         }
       },
       "recent_5": [
         {
-          "date": "2026-11-09",
-          "opponent": "Almeida, Siddharta",
+          "date": "2026-12-21",
+          "opponent": "Stefanidis, Marco",
           "won": true,
-          "score": "4:2",
-          "tournament_id": "Timetable-Tournament-09.11.-10.11.2026"
+          "score": "3:2",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-11-09",
-          "opponent": "Happek, Sven",
+          "date": "2026-12-21",
+          "opponent": "Robben, Bennet",
           "won": true,
-          "score": "3:1",
-          "tournament_id": "Timetable-Tournament-09.11.-10.11.2026"
+          "score": "4:0",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-11-09",
-          "opponent": "Colvin, Tom",
-          "won": true,
-          "score": "3:1",
-          "tournament_id": "Timetable-Tournament-09.11.-10.11.2026"
-        },
-        {
-          "date": "2026-11-09",
-          "opponent": "Koloidenko, Pylyp",
-          "won": true,
-          "score": "3:1",
-          "tournament_id": "Timetable-Tournament-09.11.-10.11.2026"
-        },
-        {
-          "date": "2026-11-09",
-          "opponent": "Luu, Finn",
+          "date": "2026-12-21",
+          "opponent": "Löffler, Jeromy",
           "won": false,
-          "score": "1:3",
-          "tournament_id": "Timetable-Tournament-09.11.-10.11.2026"
+          "score": "3:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Cheaib, Dauud",
+          "won": true,
+          "score": "3:1",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Neumaier, Marcel",
+          "won": false,
+          "score": "1:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 2,
+          "matches_won": 6,
+          "matches_lost": 3,
+          "sets_won": 25,
+          "sets_lost": 19,
+          "earnings": 600
+        },
         {
           "tournament_id": "Timetable-Tournament-09.11.-10.11.2026",
           "date": "2026-11-09",
@@ -236723,10 +237786,10 @@
       "tournament_wins": 0,
       "tournaments_played": 16,
       "total_earnings": 3945,
-      "attendance_rate": 8.0,
+      "attendance_rate": 7.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 9,
+      "tournaments_since": 10,
       "last_seen": "2026-11-12",
       "first_seen": "2025-07-21",
       "h2h": {
@@ -237333,7 +238396,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 28,
+      "tournaments_since": 29,
       "last_seen": "2026-08-24",
       "first_seen": "2025-07-21",
       "h2h": {
@@ -237702,7 +238765,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 115,
+      "tournaments_since": 116,
       "last_seen": "2025-07-21",
       "first_seen": "2025-07-21",
       "h2h": {
@@ -237837,7 +238900,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-24",
       "h2h": {
@@ -237908,7 +238971,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-24",
       "h2h": {
@@ -237979,7 +239042,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-24",
       "h2h": {
@@ -238050,7 +239113,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-24",
       "h2h": {
@@ -238121,7 +239184,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 114,
+      "tournaments_since": 115,
       "last_seen": "2025-07-24",
       "first_seen": "2025-07-24",
       "h2h": {
@@ -238192,7 +239255,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 112,
+      "tournaments_since": 113,
       "last_seen": "2025-07-31",
       "first_seen": "2025-07-31",
       "h2h": {
@@ -238337,7 +239400,7 @@
       "attendance_rate": 4.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 25,
+      "tournaments_since": 26,
       "last_seen": "2026-09-11",
       "first_seen": "2025-08-04",
       "h2h": {
@@ -238728,7 +239791,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -238806,7 +239869,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -238877,7 +239940,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -238948,7 +240011,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 109,
+      "tournaments_since": 110,
       "last_seen": "2025-08-14",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -239117,7 +240180,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -239188,7 +240251,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -239259,7 +240322,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -239330,7 +240393,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 110,
+      "tournaments_since": 111,
       "last_seen": "2025-08-11",
       "first_seen": "2025-08-11",
       "h2h": {
@@ -239401,7 +240464,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 109,
+      "tournaments_since": 110,
       "last_seen": "2025-08-14",
       "first_seen": "2025-08-14",
       "h2h": {
@@ -239536,7 +240599,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 44,
+      "tournaments_since": 45,
       "last_seen": "2026-06-15",
       "first_seen": "2025-08-21",
       "h2h": {
@@ -239763,7 +240826,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 104,
+      "tournaments_since": 105,
       "last_seen": "2025-09-08",
       "first_seen": "2025-09-08",
       "h2h": {
@@ -239898,7 +240961,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 14,
+      "tournaments_since": 15,
       "last_seen": "2026-10-22",
       "first_seen": "2025-09-08",
       "h2h": {
@@ -240138,10 +241201,10 @@
       "tournament_wins": 0,
       "tournaments_played": 14,
       "total_earnings": 2130,
-      "attendance_rate": 7.0,
+      "attendance_rate": 6.9,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 4,
+      "tournaments_since": 5,
       "last_seen": "2026-11-30",
       "first_seen": "2025-09-08",
       "h2h": {
@@ -240682,7 +241745,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 103,
+      "tournaments_since": 104,
       "last_seen": "2025-09-11",
       "first_seen": "2025-09-11",
       "h2h": {
@@ -240817,7 +241880,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 102,
+      "tournaments_since": 103,
       "last_seen": "2025-09-15",
       "first_seen": "2025-09-15",
       "h2h": {
@@ -240952,7 +242015,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 99,
+      "tournaments_since": 100,
       "last_seen": "2025-09-29",
       "first_seen": "2025-09-29",
       "h2h": {
@@ -241051,34 +242114,34 @@
     },
     "Itagaki, Akito": {
       "name": "Itagaki, Akito",
-      "total_matches": 140,
-      "wins": 51,
-      "losses": 89,
-      "win_rate": 36.4,
-      "sets_won": 331,
-      "sets_lost": 362,
-      "deuce_won": 71,
-      "deuce_total": 155,
-      "deuce_win_rate": 45.8,
-      "first_set_total": 140,
-      "first_set_win_match_win": 31,
-      "comeback_chances": 74,
-      "comeback_wins": 20,
-      "comeback_rate": 27.0,
-      "wins_2_0": 7,
+      "total_matches": 147,
+      "wins": 53,
+      "losses": 94,
+      "win_rate": 36.1,
+      "sets_won": 345,
+      "sets_lost": 382,
+      "deuce_won": 73,
+      "deuce_total": 162,
+      "deuce_win_rate": 45.1,
+      "first_set_total": 147,
+      "first_set_win_match_win": 32,
+      "comeback_chances": 78,
+      "comeback_wins": 21,
+      "comeback_rate": 26.9,
+      "wins_2_0": 8,
       "wins_2_1": 26,
       "losses_0_2": 16,
-      "losses_1_2": 26,
+      "losses_1_2": 29,
       "ko_wins": 2,
       "ko_losses": 11,
       "ko_total": 13,
-      "group_wins": 44,
-      "group_losses": 76,
-      "group_total": 120,
+      "group_wins": 46,
+      "group_losses": 81,
+      "group_total": 127,
       "clutch_rate": 15.4,
-      "group_win_rate": 36.7,
-      "form_last10": 20.0,
-      "form_trend": -16.4,
+      "group_win_rate": 36.2,
+      "form_last10": 30.0,
+      "form_trend": -6.1,
       "best_victim": {
         "name": "Nogami, Makoto",
         "wins": 5,
@@ -241092,13 +242155,13 @@
         "win_pct": 0.0
       },
       "tournament_wins": 1,
-      "tournaments_played": 18,
-      "total_earnings": 6300,
-      "attendance_rate": 9.0,
-      "current_streak": 0,
+      "tournaments_played": 19,
+      "total_earnings": 6495,
+      "attendance_rate": 9.4,
+      "current_streak": 1,
       "longest_streak": 3,
-      "tournaments_since": 3,
-      "last_seen": "2026-12-07",
+      "tournaments_since": 0,
+      "last_seen": "2026-12-21",
       "first_seen": "2025-09-29",
       "h2h": {
         "Turrini, Rafael Vinicius": {
@@ -241163,21 +242226,21 @@
         },
         "Robben, Bennet": {
           "wins": 4,
-          "losses": 2,
-          "sets_won": 21,
-          "sets_lost": 11
+          "losses": 3,
+          "sets_won": 23,
+          "sets_lost": 15
         },
         "Stefanidis, Marco": {
-          "wins": 6,
+          "wins": 7,
           "losses": 2,
-          "sets_won": 29,
-          "sets_lost": 11
+          "sets_won": 32,
+          "sets_lost": 13
         },
         "Lama, Jaime": {
           "wins": 1,
-          "losses": 2,
-          "sets_won": 10,
-          "sets_lost": 6
+          "losses": 3,
+          "sets_won": 12,
+          "sets_lost": 9
         },
         "Zeimys, Kestutis": {
           "wins": 1,
@@ -241301,9 +242364,9 @@
         },
         "Löffler, Jeromy": {
           "wins": 2,
-          "losses": 1,
-          "sets_won": 9,
-          "sets_lost": 6
+          "losses": 2,
+          "sets_won": 10,
+          "sets_lost": 10
         },
         "Lama, Jaime 3 Hollo, Mike +3 +6": {
           "wins": 1,
@@ -241385,9 +242448,9 @@
         },
         "Cheaib, Dauud": {
           "wins": 1,
-          "losses": 1,
-          "sets_won": 6,
-          "sets_lost": 4
+          "losses": 2,
+          "sets_won": 7,
+          "sets_lost": 7
         },
         "Ostrovskyi, Andrii": {
           "wins": 1,
@@ -241424,46 +242487,68 @@
           "losses": 2,
           "sets_won": 5,
           "sets_lost": 10
+        },
+        "Neumaier, Marcel": {
+          "wins": 1,
+          "losses": 0,
+          "sets_won": 4,
+          "sets_lost": 0
+        },
+        "Pellny, Thomas": {
+          "wins": 0,
+          "losses": 1,
+          "sets_won": 1,
+          "sets_lost": 4
         }
       },
       "recent_5": [
         {
-          "date": "2026-12-07",
-          "opponent": "Moreno, Alex",
-          "won": false,
-          "score": "0:4",
-          "tournament_id": "Timetable-Tournament-07.12.-08.12.2026"
-        },
-        {
-          "date": "2026-12-07",
-          "opponent": "Nogami, Makoto",
-          "won": true,
-          "score": "4:1",
-          "tournament_id": "Timetable-Tournament-07.12.-08.12.2026"
-        },
-        {
-          "date": "2026-12-07",
-          "opponent": "Qiu, Liang",
+          "date": "2026-12-21",
+          "opponent": "Löffler, Jeromy",
           "won": false,
           "score": "1:4",
-          "tournament_id": "Timetable-Tournament-07.12.-08.12.2026"
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-07",
-          "opponent": "Stefanidis, Marco",
+          "date": "2026-12-21",
+          "opponent": "Cheaib, Dauud",
           "won": false,
-          "score": "3:3",
-          "tournament_id": "Timetable-Tournament-07.12.-08.12.2026"
+          "score": "1:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         },
         {
-          "date": "2026-12-07",
-          "opponent": "Happek, Sven",
+          "date": "2026-12-21",
+          "opponent": "Neumaier, Marcel",
+          "won": true,
+          "score": "4:0",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Lama, Jaime",
           "won": false,
-          "score": "3:3",
-          "tournament_id": "Timetable-Tournament-07.12.-08.12.2026"
+          "score": "2:3",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
+        },
+        {
+          "date": "2026-12-21",
+          "opponent": "Robben, Bennet",
+          "won": false,
+          "score": "2:4",
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026"
         }
       ],
       "tournament_results": [
+        {
+          "tournament_id": "Timetable-Tournament-21.12.-22.12.2026",
+          "date": "2026-12-21",
+          "rank": 7,
+          "matches_won": 2,
+          "matches_lost": 5,
+          "sets_won": 14,
+          "sets_lost": 20,
+          "earnings": 195
+        },
         {
           "tournament_id": "Timetable-Tournament-07.12.-08.12.2026",
           "date": "2026-12-07",
@@ -241684,7 +242769,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 99,
+      "tournaments_since": 100,
       "last_seen": "2025-09-29",
       "first_seen": "2025-09-29",
       "h2h": {
@@ -241755,7 +242840,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 97,
+      "tournaments_since": 98,
       "last_seen": "2025-10-13",
       "first_seen": "2025-10-13",
       "h2h": {
@@ -241890,7 +242975,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 74,
+      "tournaments_since": 75,
       "last_seen": "2026-02-09",
       "first_seen": "2025-10-13",
       "h2h": {
@@ -242111,7 +243196,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 73,
+      "tournaments_since": 74,
       "last_seen": "2026-02-12",
       "first_seen": "2025-10-27",
       "h2h": {
@@ -242298,7 +243383,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 84,
+      "tournaments_since": 85,
       "last_seen": "2025-12-15",
       "first_seen": "2025-10-27",
       "h2h": {
@@ -242529,7 +243614,7 @@
       "attendance_rate": 3.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 1,
+      "tournaments_since": 2,
       "last_seen": "2026-12-14",
       "first_seen": "2025-11-03",
       "h2h": {
@@ -242838,7 +243923,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 81,
+      "tournaments_since": 82,
       "last_seen": "2026-01-08",
       "first_seen": "2025-11-03",
       "h2h": {
@@ -243013,7 +244098,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 85,
+      "tournaments_since": 86,
       "last_seen": "2025-12-08",
       "first_seen": "2025-11-03",
       "h2h": {
@@ -243176,7 +244261,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 13,
+      "tournaments_since": 14,
       "last_seen": "2026-10-26",
       "first_seen": "2025-11-17",
       "h2h": {
@@ -243401,7 +244486,7 @@
       "attendance_rate": 14.4,
       "current_streak": 0,
       "longest_streak": 3,
-      "tournaments_since": 2,
+      "tournaments_since": 3,
       "last_seen": "2026-12-10",
       "first_seen": "2025-11-17",
       "h2h": {
@@ -244218,7 +245303,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 88,
+      "tournaments_since": 89,
       "last_seen": "2025-11-24",
       "first_seen": "2025-11-24",
       "h2h": {
@@ -244353,7 +245438,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 88,
+      "tournaments_since": 89,
       "last_seen": "2025-11-24",
       "first_seen": "2025-11-24",
       "h2h": {
@@ -244482,7 +245567,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 87,
+      "tournaments_since": 88,
       "last_seen": "2025-12-01",
       "first_seen": "2025-12-01",
       "h2h": {
@@ -244617,7 +245702,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 85,
+      "tournaments_since": 86,
       "last_seen": "2025-12-08",
       "first_seen": "2025-12-08",
       "h2h": {
@@ -244762,7 +245847,7 @@
       "attendance_rate": 5.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 8,
+      "tournaments_since": 9,
       "last_seen": "2026-11-16",
       "first_seen": "2025-12-15",
       "h2h": {
@@ -245203,7 +246288,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 82,
+      "tournaments_since": 83,
       "last_seen": "2025-12-22",
       "first_seen": "2025-12-22",
       "h2h": {
@@ -245348,7 +246433,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 61,
+      "tournaments_since": 62,
       "last_seen": "2026-04-02",
       "first_seen": "2026-01-08",
       "h2h": {
@@ -245597,7 +246682,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 78,
+      "tournaments_since": 79,
       "last_seen": "2026-01-19",
       "first_seen": "2026-01-19",
       "h2h": {
@@ -245732,7 +246817,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 74,
+      "tournaments_since": 75,
       "last_seen": "2026-02-09",
       "first_seen": "2026-02-09",
       "h2h": {
@@ -245803,7 +246888,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 64,
+      "tournaments_since": 65,
       "last_seen": "2026-03-19",
       "first_seen": "2026-03-05",
       "h2h": {
@@ -245978,7 +247063,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 64,
+      "tournaments_since": 65,
       "last_seen": "2026-03-19",
       "first_seen": "2026-03-19",
       "h2h": {
@@ -246049,7 +247134,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 63,
+      "tournaments_since": 64,
       "last_seen": "2026-03-23",
       "first_seen": "2026-03-23",
       "h2h": {
@@ -246184,7 +247269,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 61,
+      "tournaments_since": 62,
       "last_seen": "2026-04-02",
       "first_seen": "2026-04-02",
       "h2h": {
@@ -246323,7 +247408,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 6,
+      "tournaments_since": 7,
       "last_seen": "2026-11-23",
       "first_seen": "2026-04-06",
       "h2h": {
@@ -246656,7 +247741,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 6,
+      "tournaments_since": 7,
       "last_seen": "2026-11-23",
       "first_seen": "2026-05-04",
       "h2h": {
@@ -246899,7 +247984,7 @@
       "attendance_rate": 2.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 18,
+      "tournaments_since": 19,
       "last_seen": "2026-10-08",
       "first_seen": "2026-05-07",
       "h2h": {
@@ -247178,7 +248263,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 52,
+      "tournaments_since": 53,
       "last_seen": "2026-05-07",
       "first_seen": "2026-05-07",
       "h2h": {
@@ -247313,7 +248398,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 51,
+      "tournaments_since": 52,
       "last_seen": "2026-05-11",
       "first_seen": "2026-05-11",
       "h2h": {
@@ -247448,7 +248533,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 27,
+      "tournaments_since": 28,
       "last_seen": "2026-08-31",
       "first_seen": "2026-05-14",
       "h2h": {
@@ -247645,7 +248730,7 @@
       "attendance_rate": 3.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 8,
+      "tournaments_since": 9,
       "last_seen": "2026-11-16",
       "first_seen": "2026-05-14",
       "h2h": {
@@ -247974,7 +249059,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248045,7 +249130,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248116,7 +249201,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248187,7 +249272,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248258,7 +249343,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248329,7 +249414,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248400,7 +249485,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248471,7 +249556,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 49,
+      "tournaments_since": 50,
       "last_seen": "2026-05-18",
       "first_seen": "2026-05-18",
       "h2h": {
@@ -248542,7 +249627,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 38,
+      "tournaments_since": 39,
       "last_seen": "2026-07-13",
       "first_seen": "2026-05-25",
       "h2h": {
@@ -248723,7 +249808,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 38,
+      "tournaments_since": 39,
       "last_seen": "2026-07-13",
       "first_seen": "2026-06-15",
       "h2h": {
@@ -248938,7 +250023,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 39,
+      "tournaments_since": 40,
       "last_seen": "2026-07-06",
       "first_seen": "2026-06-29",
       "h2h": {
@@ -249117,7 +250202,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 2,
-      "tournaments_since": 32,
+      "tournaments_since": 33,
       "last_seen": "2026-08-06",
       "first_seen": "2026-07-20",
       "h2h": {
@@ -249344,7 +250429,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 36,
+      "tournaments_since": 37,
       "last_seen": "2026-07-20",
       "first_seen": "2026-07-20",
       "h2h": {
@@ -249489,7 +250574,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 13,
+      "tournaments_since": 14,
       "last_seen": "2026-10-26",
       "first_seen": "2026-07-23",
       "h2h": {
@@ -249710,7 +250795,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 32,
+      "tournaments_since": 33,
       "last_seen": "2026-08-06",
       "first_seen": "2026-08-06",
       "h2h": {
@@ -249855,7 +250940,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 20,
+      "tournaments_since": 21,
       "last_seen": "2026-09-28",
       "first_seen": "2026-08-10",
       "h2h": {
@@ -250070,7 +251155,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 24,
+      "tournaments_since": 25,
       "last_seen": "2026-09-14",
       "first_seen": "2026-09-14",
       "h2h": {
@@ -250205,7 +251290,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 19,
+      "tournaments_since": 20,
       "last_seen": "2026-10-05",
       "first_seen": "2026-10-05",
       "h2h": {
@@ -250350,7 +251435,7 @@
       "attendance_rate": 1.0,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 6,
+      "tournaments_since": 7,
       "last_seen": "2026-11-23",
       "first_seen": "2026-10-08",
       "h2h": {
@@ -250531,7 +251616,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 18,
+      "tournaments_since": 19,
       "last_seen": "2026-10-08",
       "first_seen": "2026-10-08",
       "h2h": {
@@ -250666,7 +251751,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 13,
+      "tournaments_since": 14,
       "last_seen": "2026-10-26",
       "first_seen": "2026-10-26",
       "h2h": {
@@ -250801,7 +251886,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 12,
+      "tournaments_since": 13,
       "last_seen": "2026-11-02",
       "first_seen": "2026-11-02",
       "h2h": {
@@ -250936,7 +252021,7 @@
       "attendance_rate": 0.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 11,
+      "tournaments_since": 12,
       "last_seen": "2026-11-05",
       "first_seen": "2026-11-05",
       "h2h": {
@@ -251071,7 +252156,7 @@
       "attendance_rate": 1.5,
       "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 2,
+      "tournaments_since": 3,
       "last_seen": "2026-12-10",
       "first_seen": "2026-11-12",
       "h2h": {
@@ -251296,9 +252381,9 @@
       "tournaments_played": 2,
       "total_earnings": 570,
       "attendance_rate": 1.0,
-      "current_streak": 1,
+      "current_streak": 0,
       "longest_streak": 1,
-      "tournaments_since": 0,
+      "tournaments_since": 1,
       "last_seen": "2026-12-17",
       "first_seen": "2026-11-19",
       "h2h": {
